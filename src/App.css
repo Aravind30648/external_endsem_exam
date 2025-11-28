@@ -1,0 +1,17 @@
+.app {
+  height: 100vh;
+  padding: 40px;
+  transition: 0.3s;
+}
+
+/* Light theme */
+.light {
+  background: white;
+  color: black;
+}
+
+/* Dark theme */
+.dark {
+  background: #121212;
+  color: white;
+}
